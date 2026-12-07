@@ -1,0 +1,6 @@
+{
+  "client_id": "https://knu-acc3.github.io/prompt-an-arcade/oauth-client.json",
+  "client_name": "Prompt an Arcade",
+  "redirect_uris": ["https://knu-acc3.github.io/prompt-an-arcade/"],
+  "token_endpoint_auth_method": "none"
+}

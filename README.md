@@ -32,7 +32,10 @@ back to a ready-made game instead of leaving a blank screen.
 Both models are **not paid-only**, so Quest balance can run the app. One game
 uses one text request, paid from the visitor's own balance. Sign-in uses the
 [`<polli-connect>` drop-in](https://github.com/pollinations/pollinations/blob/main/BRING_YOUR_OWN_POLLEN.md#-drop-in-button-no-build-step)
-with `budget="1"` and `expiry="1"`. No App Key, no pasted keys.
+with `budget="1"` and `expiry="1"`. Its `app-key` is the public
+[OAuth Client ID Metadata Document](oauth-client.json) served from this site, so
+the consent screen shows the app name and the key stays scoped to this page.
+No pasted keys.
 
 The model is asked for a strict JSON object. The page sanitises every field:
 colours must be hex, values are clamped to playable ranges, emoji are reduced
